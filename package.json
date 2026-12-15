@@ -1,6 +1,6 @@
 {
   "name": "democracy",
-  "version": "4.0.1",
+  "version": "4.0.2",
   "description": "Node.js unicast discovery, master-slave elections and pub/sub.",
   "homepage": "https://github.com/goldfire/democracy.js",
   "keywords": [
