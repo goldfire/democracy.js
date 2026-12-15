@@ -28,8 +28,8 @@
     "nanoid": "3.3.7"
   },
   "devDependencies": {
-    "eslint": "5.9.*",
-    "eslint-config-airbnb-base": "13.1.*",
+    "eslint": "10.17.*",
+    "eslint-config-airbnb-base": "15.0.*",
     "eslint-plugin-import": "2.14.*"
   },
   "engines": [
